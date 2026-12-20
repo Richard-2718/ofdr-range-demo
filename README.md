@@ -1,5 +1,15 @@
 # OFDR range estimation
 
+[**Open the ranging lab**](https://richard-2718.github.io/ofdr-range-demo/) · [中文演示](https://richard-2718.github.io/ofdr-range-demo/?lang=zh)
+
+Try a uniform sweep, restore the ripple and switch to **Peak detail**. Drag across the spectrum to inspect individual FFT bins. The overview follows the simulated reflector. The detailed view spans eight bins on each side of the true position.
+
+Change the bandwidth and sample count to explore the range limit. The distance slider leaves enough margin for the largest available sweep-rate ripple of 15%. When a setting would exceed that limit, the lab shortens the distance and displays the new value.
+
+**Export CSV** saves the full one-sided spectrum in linear amplitude. **Copy link** shares the simulation parameters. The plots use a common ideal peak reference and show magnitudes down to −65 dB.
+
+Download the repository and open `docs/index.html` for offline use. The browser code includes a radix-2 FFT and has no external dependencies. Run `node test.cjs` with Node.js 18 or later to compare the implementation against direct Fourier summation and the Python reference values.
+
 A reflector sits 5 m along a simulated optical fiber. With 8% ripple in the laser sweep rate, a direct FFT puts the strongest peak at **4.62463 m**. Resampling the same signal at uniform optical frequency intervals moves the peak to **4.99981 m**.
 
 ![Range profiles before and after resampling, with a close-up of the reflector peak](comparison.png)

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compare FFT range estimates with and without optical frequency resampling.">
+<title>OFDR fiber ranging · Optics Lab</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="model.js"></script>
+<script defer src="lab.js"></script>
+<script defer src="view.js"></script>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="brand" href="https://github.com/Richard-2718#interactive-experiments"><svg viewBox="0 0 48 34" aria-hidden="true"><path d="M1 6L24 6 46 17 24 28H1" fill="none" stroke="#009ede" stroke-width="2"/><path d="M24 1Q11 17 24 33Q37 17 24 1" fill="#bce9fc" fill-opacity=".85" stroke="#075b86" stroke-width="1.6"/><path d="M1 17H46" stroke="#e49b18" stroke-width="2"/><circle cx="45" cy="17" r="2.6" fill="#982447"/></svg>Optics Lab</a>
+    <div class="tools"><a id="sibling"></a><button id="lang"></button><a class="button" id="source" href="https://github.com/Richard-2718/ofdr-range-demo" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 3l-4 18"/></svg><span class="source-text">GitHub</span></a></div>
+  </div>
+  <div class="intro"><div><h1 id="title"></h1><p id="summary"></p></div>
+    <div class="actions"><button id="csv"></button><button id="share"></button></div>
+  </div>
+  <div class="hero">
+    <section class="panel bench">
+      <div class="panel-title"><h2 id="traceTitle"></h2><div class="switch"><button id="wide"></button><button id="near"></button></div></div>
+      <div id="bench" class="plot" tabindex="0"></div>
+      <div class="row"><div id="key" class="legend"></div><span id="note" class="fig-note"></span></div>
+      <dl class="readings" id="readings"></dl>
+    </section>
+    <section class="panel controls">
+      <div class="panel-title"><h2 id="adjust"></h2><button id="reset"></button></div>
+      <div class="with-presets" id="first"></div>
+      <div id="second"></div>
+      <div id="third"></div>
+      <div class="full" id="fourth"></div>
+      <button class="primary" id="run"></button>
+    </section>
+  </div>
+  <div class="lower">
+    <section class="panel"><div class="panel-title"><h2 id="chart1"></h2><div class="legend" id="key1"></div></div>
+      <div class="graphic plot" id="interactive"></div><p id="caption1"></p>
+    </section>
+    <section class="panel"><div class="panel-title"><h2 id="chart2"></h2><div id="key2" class="small"></div></div>
+      <div class="graphic plot" id="detail"></div><p id="caption2"></p>
+    </section>
+  </div>
+  <details><summary id="about"></summary><div id="model"></div></details>
+  <noscript>Enable JavaScript to use this interactive optical model.</noscript>
+</main>
+</body>
+</html>
